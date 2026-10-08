@@ -1,0 +1,1 @@
+{ "name": "video-custo", "version": "0.1.0", "description": "Faixa com quanto cada vídeo de ofertas gasta do limite e quantos ainda cabem", "types": "./types/index.d.ts" }

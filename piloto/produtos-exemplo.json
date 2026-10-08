@@ -1,0 +1,51 @@
+{
+ "titulo": "Achadinhos do dia",
+ "subtitulo": "Cozinhas completas",
+ "canal": "Canal de Exemplo",
+ "grupo_vip": "https://exemplo/grupo",
+ "segundos_por_produto": 8,
+ "produtos": [
+  {
+   "nome": "Cozinha Compacta 4 Peças com Balcão e Paneleiro Branco",
+   "destaque": "Ideal para espaços pequenos",
+   "specs": [
+    "L 1,60 m",
+    "A 2,02 m",
+    "P 0,45 m",
+    "MDP 15 mm"
+   ],
+   "preco": 899.9,
+   "preco_de": 1299.9,
+   "preco_pix": 854.9,
+   "parcelas": "10x R$ 89,99 sem juros",
+   "frete_gratis": true,
+   "imgs": [
+    "assets/p01.jpg",
+    "assets/p04.jpg",
+    "assets/p05.jpg"
+   ],
+   "link": "https://exemplo/link1"
+  },
+  {
+   "nome": "Organizador de Geladeira Transparente Kit 6",
+   "preco": 49.9,
+   "parcelas": "6x R$ 8,32",
+   "img": "assets/p02.jpg",
+   "link": "https://exemplo/link2"
+  },
+  {
+   "nome": "Air Fryer 4L Digital",
+   "specs": [
+    "4 litros",
+    "1500 W",
+    "110 V"
+   ],
+   "preco": 329,
+   "preco_de": 459,
+   "frete_gratis": true,
+   "img": "assets/p03.jpg",
+   "link": "https://exemplo/link3"
+  }
+ ],
+ "resolucao": "720p"
+}

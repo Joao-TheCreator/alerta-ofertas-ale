@@ -1,0 +1,11 @@
+# vídeos e áudios renderizados (grandes demais para o git)
+*.mp4
+*.m4a
+*.mp3
+videos/
+
+# configuração local do Claude Code
+.claude/settings.local.json
+
+# tipos gerados pelo engine dos mods
+mods/*/.claude-plugin/types/
