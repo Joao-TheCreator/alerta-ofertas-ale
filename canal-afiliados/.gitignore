@@ -1,0 +1,14 @@
+node_modules
+.env
+.hyperframes
+scratch
+sfx
+projects/*/assets
+projects/*/audio
+projects/*/inbox
+projects/*/hyperframes
+projects/*/preview
+*.mp4
+*.wav
+*.log
+projects/teste-pipeline

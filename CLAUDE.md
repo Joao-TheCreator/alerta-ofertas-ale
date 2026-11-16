@@ -1,5 +1,7 @@
 # Alerta de Ofertas com Alê — produção de vídeos
 
+> **Branch `joao/canal-afiliados`:** também contém o canal **TOP5 BR** do João (rankings "Top 5" narrados), em `canal-afiliados/`, com regras próprias em `canal-afiliados/CLAUDE.md`. Para trabalhar nele, abra o Claude Code dentro de `canal-afiliados/`. O resto deste arquivo vale só para o canal da Alê.
+
 Vídeos de YouTube no formato "achadinhos": produtos estáticos passando, com fotos, medidas, preço de/por, Pix, parcelas e "Link nº X abaixo do vídeo". Canal **Alerta de Ofertas com Alê** (mãe do João). A monetização é por marcação de produtos no **YouTube Shopping** (cartões abaixo do vídeo), não por link na descrição.
 
 ## Como fazer um vídeo
